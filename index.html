@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamal Abd El Naser — Graphic Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=1.2">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader__inner">
+            <svg class="preloader__ring" viewBox="0 0 60 60">
+                <circle cx="30" cy="30" r="26" fill="none" stroke-width="1"/>
+            </svg>
+            <span class="preloader__initials">GN</span>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor" class="cursor"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <a href="#home" class="nav__brand" id="logoBrand">
+                <span class="logo-wrap">
+                    <span class="logo-row logo-row--1">
+                        <span class="logo-char" style="--i:0">G</span><span class="logo-char" style="--i:1">A</span><span class="logo-char" style="--i:2">M</span><span class="logo-char" style="--i:3">A</span><span class="logo-char" style="--i:4">L</span>
+                    </span>
+                    <span class="logo-divider"><span class="logo-div-line"></span><span class="logo-diamond">◆</span><span class="logo-div-line"></span></span>
+                    <span class="logo-row logo-row--2">
+                        <span class="logo-char2" style="--i:0">A</span><span class="logo-char2" style="--i:1">B</span><span class="logo-char2" style="--i:2">D</span><span class="logo-sp"> </span><span class="logo-char2" style="--i:3">E</span><span class="logo-char2" style="--i:4">L</span><span class="logo-sp"> </span><span class="logo-char2" style="--i:5">N</span><span class="logo-char2" style="--i:6">A</span><span class="logo-char2" style="--i:7">S</span><span class="logo-char2" style="--i:8">E</span><span class="logo-char2" style="--i:9">R</span>
+                    </span>
+                </span>
+            </a>
+
+            <ul class="nav__menu" id="navMenu">
+                <li><a href="#home"   class="nav__link" data-section="home">Home</a></li>
+                <li><a href="#about"  class="nav__link" data-section="about">About</a></li>
+                <li><a href="#work"   class="nav__link" data-section="work">Work</a></li>
+                <li><a href="#skills" class="nav__link" data-section="skills">Skills</a></li>
+                <li><a href="#contact" class="nav__link" data-section="contact">Contact</a></li>
+            </ul>
+
+            <div class="nav__actions">
+                <button class="nav__theme" id="themeToggle" aria-label="Toggle theme">
+                    <span class="nav__theme-icon nav__theme-icon--light">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                        </svg>
+                    </span>
+                    <span class="nav__theme-icon nav__theme-icon--dark">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </span>
+                </button>
+                <a href="#contact" class="nav__cta">Hire Me</a>
+                <button class="nav__burger" id="navBurger" aria-label="Menu">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ── HERO ── -->
+        <section class="hero" id="home">
+            <div class="hero__bg">
+                <div class="hero__noise"></div>
+                <div class="hero__orb hero__orb--1"></div>
+                <div class="hero__orb hero__orb--2"></div>
+            </div>
+
+            <div class="hero__layout">
+                <!-- Left column -->
+                <div class="hero__content">
+                    <p class="hero__eyebrow">
+                        <span class="hero__dot"></span>
+                        Available for freelance
+                    </p>
+
+                    <h1 class="hero__heading">
+                        <span class="hero__heading-line">
+                            <em>Creative</em>
+                        </span>
+                        <span class="hero__heading-line">
+                            Graphic
+                        </span>
+                        <span class="hero__heading-line">
+                            Designer
+                        </span>
+                    </h1>
+
+                    <p class="hero__sub">
+                        I transform ideas into compelling visuals —<br>
+                        brand identities, social media, and print.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="#work" class="btn btn--primary">
+                            View Portfolio
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn--ghost">
+                            Contact Me
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/201024665053" target="_blank" rel="noopener" class="btn btn--ghost">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.885 9.888-9.885 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.89 6.994c-.003 5.45-4.437 9.885-9.885 9.885m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                            WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="hero__stats">
+                        <div class="hero__stat">
+                            <span class="hero__stat-num" data-count="50">0</span><span class="hero__stat-suf">+</span>
+                            <span class="hero__stat-label">Projects</span>
+                        </div>
+                        <div class="hero__stat-divider"></div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-num" data-count="30">0</span><span class="hero__stat-suf">+</span>
+                            <span class="hero__stat-label">Clients</span>
+                        </div>
+                        <div class="hero__stat-divider"></div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-num" data-count="3">0</span><span class="hero__stat-suf">+</span>
+                            <span class="hero__stat-label">Years</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right column — photo -->
+                <div class="hero__photo-col">
+                    <div class="hero__photo-wrap">
+                        <div class="hero__photo-frame">
+                            <canvas class="hero__photo-canvas" id="photoCanvas"></canvas>
+                            <img src="assets/Gemini_Generated_Image_c1w3ixc1w3ixc1w3.png" alt="Gamal Abd El Naser — Graphic Designer" class="hero__photo-img" loading="eager">
+                        </div>
+                        <div class="hero__photo-badge">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                            </svg>
+                            <span>Creative</span>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="hero__scroll">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <polyline points="6 9 12 15 18 9"/>
+                </svg>
+                Scroll
+            </a>
+        </section>
+
+        <!-- ── ABOUT ── -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="about__grid">
+                    <div class="about__image-col">
+                        <div class="about__image-wrap reveal">
+                            <canvas class="about__canvas" id="aboutCanvas"></canvas>
+                            <img src="assets/Gemini_Generated_Image_c1w3ixc1w3ixc1w3.png" alt="Gamal Abd El Naser" class="about__image">
+                            <div class="about__image-overlay"></div>
+                        </div>
+                        <div class="about__exp-card reveal delay-1">
+                            <span class="about__exp-num">3<sup>+</sup></span>
+                            <span class="about__exp-text">Years of<br>Experience</span>
+                        </div>
+                    </div>
+
+                    <div class="about__text-col">
+                        <p class="section__label reveal">About Me</p>
+                        <h2 class="section__title reveal delay-1">
+                            Turning vision<br>into <em>visual impact</em>
+                        </h2>
+                        <p class="about__body reveal delay-2">
+                            I'm Gamal Abd El Naser, a graphic designer from Egypt with a passion
+                            for building powerful visual identities. I specialize in brand design,
+                            social media content, logo creation, and everything in between.
+                        </p>
+                        <p class="about__body reveal delay-2">
+                            My process is simple: understand the business, define the message,
+                            then craft visuals that speak louder than words.
+                        </p>
+
+                        <div class="about__info-grid reveal delay-2" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--sp-2); margin: var(--sp-4) 0 var(--sp-4) 0; font-size: 0.95rem; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: var(--sp-2) 0;">
+                            <div><span style="color: var(--gold); font-weight: 600;">Residence:</span> Egypt</div>
+                            <div><span style="color: var(--gold); font-weight: 600;">Email:</span> <a href="mailto:abdelnasergamal436@gmail.com">abdelnasergamal436@gmail.com</a></div>
+                            <div><span style="color: var(--gold); font-weight: 600;">Phone:</span> <a href="tel:+201024665053">01024665053</a></div>
+                            <div><span style="color: var(--gold); font-weight: 600;">WhatsApp:</span> <a href="https://wa.me/201024665053" target="_blank" rel="noopener">01024665053</a></div>
+                        </div>
+
+                        <ul class="about__pillars reveal delay-3">
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+                                </svg>
+                                Strategic brand thinking
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+                                </svg>
+                                Pixel-perfect execution
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+                                </svg>
+                                On-time delivery, every time
+                            </li>
+                        </ul>
+
+                        <a href="#contact" class="btn btn--primary reveal delay-3">
+                            Work With Me
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── WORK ── -->
+        <section class="work section" id="work">
+            <div class="container">
+                <div class="section__header reveal">
+                    <p class="section__label">Portfolio</p>
+                    <h2 class="section__title">Selected <em>Works</em></h2>
+                    <p class="section__subtitle" style="text-align: center; margin: 0 auto;">
+                        Brand identities, social media campaigns, and visual systems
+                        crafted for real-world impact.
+                    </p>
+                </div>
+
+                <div class="work__filter reveal delay-1">
+                    <button class="work__filter-btn active" data-filter="all">All</button>
+                    <button class="work__filter-btn" data-filter="branding">Branding</button>
+                    <button class="work__filter-btn" data-filter="social">Social Media</button>
+                </div>
+
+                <div class="work__grid">
+                    <!-- Card 1 -->
+                    <article class="work__card reveal" data-category="social">
+                        <a href="https://www.behance.net/gallery/238832857/Social-Media-Designs" target="_blank" rel="noopener" class="work__card-link">
+                            <div class="work__card-media">
+                                <div class="work__card-thumb work__card-thumb--1">
+                                    <img src="assets/Screenshot 2026-06-20 175044.png" alt="Social Media Designs" class="work__card-img">
+                                </div>
+                                <div class="work__card-hover">
+                                    <span class="work__card-hover-label">View on Behance</span>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                                        <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="work__card-body">
+                                <span class="work__card-cat">Social Media</span>
+                                <h3 class="work__card-title">Social Media Designs</h3>
+                                <p class="work__card-desc">Creative post graphics and campaign visuals</p>
+                            </div>
+                        </a>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="work__card reveal delay-1" data-category="branding">
+                        <a href="https://www.behance.net/gallery/242256343/Creative-Photographer-Logo-Branding" target="_blank" rel="noopener" class="work__card-link">
+                            <div class="work__card-media">
+                                <div class="work__card-thumb work__card-thumb--2">
+                                    <img src="assets/Screenshot 2026-06-20 175308.png" alt="Photographer Logo &amp; Branding" class="work__card-img">
+                                </div>
+                                <div class="work__card-hover">
+                                    <span class="work__card-hover-label">View on Behance</span>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                                        <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="work__card-body">
+                                <span class="work__card-cat">Branding</span>
+                                <h3 class="work__card-title">Photographer Logo &amp; Branding</h3>
+                                <p class="work__card-desc">Complete identity for a creative photography studio</p>
+                            </div>
+                        </a>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="work__card reveal delay-2" data-category="social">
+                        <a href="https://www.behance.net/gallery/238608767/Pizza-Social-Media-Designs" target="_blank" rel="noopener" class="work__card-link">
+                            <div class="work__card-media">
+                                <div class="work__card-thumb work__card-thumb--3">
+                                    <img src="assets/Screenshot 2026-06-20 175411.png" alt="Pizza Social Media Designs" class="work__card-img">
+                                </div>
+                                <div class="work__card-hover">
+                                    <span class="work__card-hover-label">View on Behance</span>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                                        <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="work__card-body">
+                                <span class="work__card-cat">Social Media</span>
+                                <h3 class="work__card-title">Pizza Social Media Designs</h3>
+                                <p class="work__card-desc">Mouth-watering visuals for a food brand</p>
+                            </div>
+                        </a>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="work__card reveal delay-3" data-category="branding">
+                        <a href="https://www.behance.net/gallery/230419605/CAKY-MOOD" target="_blank" rel="noopener" class="work__card-link">
+                            <div class="work__card-media">
+                                <div class="work__card-thumb work__card-thumb--4">
+                                    <img src="assets/Screenshot 2026-06-20 175436.png" alt="CAKY MOOD" class="work__card-img">
+                                </div>
+                                <div class="work__card-hover">
+                                    <span class="work__card-hover-label">View on Behance</span>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                                        <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="work__card-body">
+                                <span class="work__card-cat">Branding</span>
+                                <h3 class="work__card-title">CAKY MOOD</h3>
+                                <p class="work__card-desc">Brand identity and packaging for a bakery</p>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── SKILLS ── -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section__header reveal">
+                    <p class="section__label">Skills</p>
+                    <h2 class="section__title">Tools &amp; <em>Expertise</em></h2>
+                </div>
+
+                <div class="skills__layout">
+                    <!-- Tools -->
+                    <div class="skills__tools reveal delay-1">
+                        <h3 class="skills__group-title">Design Tools</h3>
+                        <div class="skills__tools-grid">
+                            <div class="skills__tool">
+                                <div class="skills__tool-icon skills__tool-icon--ps">Ps</div>
+                                <span>Photoshop</span>
+                            </div>
+                            <div class="skills__tool">
+                                <div class="skills__tool-icon skills__tool-icon--ai">Ai</div>
+                                <span>Illustrator</span>
+                            </div>
+                            <div class="skills__tool">
+                                <div class="skills__tool-icon skills__tool-icon--id">Id</div>
+                                <span>InDesign</span>
+                            </div>
+                            <div class="skills__tool">
+                                <div class="skills__tool-icon skills__tool-icon--cv">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 4.5a7.5 7.5 0 110 15 7.5 7.5 0 010-15zm0 2.5a5 5 0 100 10A5 5 0 0012 7zm-.5 2h1v3.5l2.5 1.5-.5.866-3-1.866V9z"/>
+                                        <path d="M12 3C7.029 3 3 7.029 3 12s4.029 9 9 9 9-4.029 9-9-4.029-9-9-9zm4.5 5.5c.276 0 .5.224.5.5s-.224.5-.5.5-.5-.224-.5-.5.224-.5.5-.5zm-9 0c.276 0 .5.224.5.5s-.224.5-.5.5-.5-.224-.5-.5.224-.5.5-.5zM12 17c-2.761 0-5-2.239-5-5s2.239-5 5-5 5 2.239 5 5-2.239 5-5 5z"/>
+                                    </svg>
+                                </div>
+                                <span>Canva</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bars -->
+                    <div class="skills__bars reveal delay-2">
+                        <h3 class="skills__group-title">Specializations</h3>
+                        <div class="skills__list">
+                            <div class="skills__item">
+                                <div class="skills__item-info">
+                                    <span class="skills__item-name">Brand Identity Design</span>
+                                    <span class="skills__item-pct">95%</span>
+                                </div>
+                                <div class="skills__bar"><div class="skills__bar-fill" data-pct="95"></div></div>
+                            </div>
+                            <div class="skills__item">
+                                <div class="skills__item-info">
+                                    <span class="skills__item-name">Social Media Design</span>
+                                    <span class="skills__item-pct">92%</span>
+                                </div>
+                                <div class="skills__bar"><div class="skills__bar-fill" data-pct="92"></div></div>
+                            </div>
+                            <div class="skills__item">
+                                <div class="skills__item-info">
+                                    <span class="skills__item-name">Logo Design</span>
+                                    <span class="skills__item-pct">90%</span>
+                                </div>
+                                <div class="skills__bar"><div class="skills__bar-fill" data-pct="90"></div></div>
+                            </div>
+                            <div class="skills__item">
+                                <div class="skills__item-info">
+                                    <span class="skills__item-name">Visual Branding</span>
+                                    <span class="skills__item-pct">90%</span>
+                                </div>
+                                <div class="skills__bar"><div class="skills__bar-fill" data-pct="90"></div></div>
+                            </div>
+                            <div class="skills__item">
+                                <div class="skills__item-info">
+                                    <span class="skills__item-name">Typography</span>
+                                    <span class="skills__item-pct">88%</span>
+                                </div>
+                                <div class="skills__bar"><div class="skills__bar-fill" data-pct="88"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CONTACT ── -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="contact__grid">
+                    <!-- Info -->
+                    <div class="contact__info">
+                        <p class="section__label reveal">Get In Touch</p>
+                        <h2 class="section__title reveal delay-1">
+                            Let's build<br>something <em>great</em>
+                        </h2>
+                        <p class="contact__body reveal delay-2">
+                            Have a project in mind? I'd love to hear about it.
+                            Drop me a message and let's talk.
+                        </p>
+
+                        <ul class="contact__list reveal delay-2">
+                            <li>
+                                <a href="mailto:abdelnasergamal436@gmail.com" class="contact__item">
+                                    <span class="contact__item-icon">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                            <polyline points="22,6 12,13 2,6"/>
+                                        </svg>
+                                    </span>
+                                    <span>
+                                        <strong>Email</strong>
+                                        abdelnasergamal436@gmail.com
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="tel:+201024665053" class="contact__item">
+                                    <span class="contact__item-icon">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 015 12a19.79 19.79 0 01-3.07-8.67A2 2 0 013.92 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 8.91A16 16 0 0014 14.91l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                                        </svg>
+                                    </span>
+                                    <span>
+                                        <strong>Phone</strong>
+                                        01024665053
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://wa.me/201024665053" target="_blank" rel="noopener" class="contact__item">
+                                    <span class="contact__item-icon contact__item-icon--wa">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.885 9.888-9.885 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.89 6.994c-.003 5.45-4.437 9.885-9.885 9.885m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                        </svg>
+                                    </span>
+                                    <span>
+                                        <strong>WhatsApp</strong>
+                                        01024665053
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.behance.net/gemedaana" target="_blank" rel="noopener" class="contact__item">
+                                    <span class="contact__item-icon" style="background:#0057ff; color:#fff;">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029L23.726 17zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zM7.33 8.192c.924 0 2.01.52 2.01 1.967 0 1.17-.624 1.856-1.672 2.046v.03c1.197.18 2.133.91 2.133 2.31 0 1.85-1.496 2.605-3.2 2.605H0V8.192h7.33zm-.637 3.488c.755 0 1.174-.427 1.174-1.1 0-.73-.48-1.057-1.234-1.057H2.45v2.157h4.243zm.12 3.895c.883 0 1.374-.479 1.374-1.197 0-.84-.63-1.137-1.494-1.137H2.45v2.334h4.363z"/>
+                                        </svg>
+                                    </span>
+                                    <span>
+                                        <strong>Behance</strong>
+                                        gemedaana
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/in/gamal-abd-el-naser" target="_blank" rel="noopener" class="contact__item">
+                                    <span class="contact__item-icon" style="background:#0077b5; color:#fff;">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                        </svg>
+                                    </span>
+                                    <span>
+                                        <strong>LinkedIn</strong>
+                                        gamal-abd-el-naser
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.facebook.com/share/14i8X1VA1Wh/" target="_blank" rel="noopener" class="contact__item">
+                                    <span class="contact__item-icon" style="background:#1877f2; color:#fff;">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                        </svg>
+                                    </span>
+                                    <span>
+                                        <strong>Facebook</strong>
+                                        Gamal Abd El Naser
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <div class="contact__item">
+                                    <span class="contact__item-icon">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                            <circle cx="12" cy="10" r="3"/>
+                                        </svg>
+                                    </span>
+                                    <span>
+                                        <strong>Location</strong>
+                                        Egypt
+                                    </span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Form -->
+                    <div class="contact__form-wrap reveal delay-3">
+                        <form class="contact__form" id="contactForm" novalidate>
+                            <div class="form__row">
+                                <div class="form__field">
+                                    <label class="form__label" for="name">Name</label>
+                                    <input id="name" name="name" type="text" class="form__input" placeholder="John Doe" required>
+                                </div>
+                                <div class="form__field">
+                                    <label class="form__label" for="email">Email</label>
+                                    <input id="email" name="email" type="email" class="form__input" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form__field">
+                                <label class="form__label" for="subject">Subject</label>
+                                <input id="subject" name="subject" type="text" class="form__input" placeholder="Project Inquiry" required>
+                            </div>
+                            <div class="form__field">
+                                <label class="form__label" for="message">Message</label>
+                                <textarea id="message" name="message" class="form__input form__textarea" placeholder="Tell me about your project…" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary form__submit" id="formSubmit">
+                                <span class="form__submit-label">Send Message</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"/>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                                </svg>
+                            </button>
+                            <p class="form__status" id="formStatus"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <a href="#home" class="footer__logo">
+                        Gamal<span>.</span>
+                    </a>
+                    <p>Crafting visual stories that connect brands with people.</p>
+                </div>
+                <nav class="footer__nav">
+                    <a href="#about">About</a>
+                    <a href="#work">Work</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="footer__social">
+                    <a href="https://www.behance.net/gemedaana" target="_blank" rel="noopener" aria-label="Behance">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029L23.726 17zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zM7.33 8.192c.924 0 2.01.52 2.01 1.967 0 1.17-.624 1.856-1.672 2.046v.03c1.197.18 2.133.91 2.133 2.31 0 1.85-1.496 2.605-3.2 2.605H0V8.192h7.33zm-.637 3.488c.755 0 1.174-.427 1.174-1.1 0-.73-.48-1.057-1.234-1.057H2.45v2.157h4.243zm.12 3.895c.883 0 1.374-.479 1.374-1.197 0-.84-.63-1.137-1.494-1.137H2.45v2.334h4.363z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/gamal-abd-el-naser" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.facebook.com/share/14i8X1VA1Wh/" target="_blank" rel="noopener" aria-label="Facebook">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/201024665053" target="_blank" rel="noopener" aria-label="WhatsApp">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.885 9.888-9.885 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.89 6.994c-.003 5.45-4.437 9.885-9.885 9.885m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>2026 Gamal Abd El Naser. All rights reserved.</p>
+                <p>Designed with passion · Egypt</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+    /* ── ABOUT CANVAS — Geometric Art Background ── */
+    (function() {
+        const canvas = document.getElementById('aboutCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+
+        function resize() {
+            canvas.width  = canvas.offsetWidth;
+            canvas.height = canvas.offsetHeight;
+        }
+        resize();
+        window.addEventListener('resize', resize);
+
+        const G = 'rgba(212,170,80,';
+        const A = 'rgba(255,190,60,';
+        const W = () => canvas.width;
+        const H = () => canvas.height;
+
+        /* ── Rotating Rings ── */
+        const rings = [
+            { cx: 0.5, cy: 0.38, r: 0.28, speed: 0.003,  dash: [18,8],  alpha: 0.22, angle: 0, width: 1 },
+            { cx: 0.5, cy: 0.38, r: 0.20, speed: -0.005, dash: [6,14],  alpha: 0.18, angle: 1, width: 1 },
+            { cx: 0.5, cy: 0.38, r: 0.35, speed: 0.002,  dash: [30,10], alpha: 0.12, angle: 2, width: 0.5 },
+            { cx: 0.72, cy: 0.72, r: 0.14, speed: 0.007, dash: [8,6],   alpha: 0.15, angle: 0, width: 1 },
+            { cx: 0.22, cy: 0.65, r: 0.10, speed: -0.006,dash: [4,8],   alpha: 0.13, angle: 0, width: 1 },
+        ];
+
+        /* ── Floating Triangles ── */
+        const triangles = Array.from({ length: 8 }, (_, i) => ({
+            x: Math.random(), y: Math.random(),
+            size: 12 + Math.random() * 28,
+            rot: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 0.008,
+            floatAngle: Math.random() * Math.PI * 2,
+            floatSpeed: 0.0005 + Math.random() * 0.001,
+            alpha: 0.06 + Math.random() * 0.12,
+            filled: Math.random() > 0.6
+        }));
+
+        /* ── Cross/Plus Sparks ── */
+        const sparks = Array.from({ length: 12 }, () => ({
+            x: Math.random(), y: Math.random(),
+            size: 4 + Math.random() * 10,
+            alpha: 0,
+            targetAlpha: 0.4 + Math.random() * 0.5,
+            pulse: Math.random() * Math.PI * 2,
+            pulseSpeed: 0.04 + Math.random() * 0.05,
+            rot: Math.random() * Math.PI / 4,
+            rotSpeed: (Math.random() - 0.5) * 0.015
+        }));
+
+        /* ── Scan Line ── */
+        let scanY = 0;
+        const scanSpeed = 0.0012;
+
+        /* ── Constellation Lines ── */
+        const nodes = Array.from({ length: 8 }, () => ({
+            x: Math.random(), y: Math.random(),
+            vx: (Math.random() - 0.5) * 0.0003,
+            vy: (Math.random() - 0.5) * 0.0003
+        }));
+
+        function drawStar(cx, cy, size, rot, alpha) {
+            ctx.save();
+            ctx.translate(cx, cy);
+            ctx.rotate(rot);
+            ctx.strokeStyle = `${G}${alpha})`;
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(-size, 0); ctx.lineTo(size, 0);
+            ctx.moveTo(0, -size); ctx.lineTo(0, size);
+            ctx.moveTo(-size*0.6, -size*0.6); ctx.lineTo(size*0.6, size*0.6);
+            ctx.moveTo(size*0.6, -size*0.6); ctx.lineTo(-size*0.6, size*0.6);
+            ctx.stroke();
+            /* center dot */
+            ctx.beginPath();
+            ctx.arc(0, 0, size * 0.12, 0, Math.PI * 2);
+            ctx.fillStyle = `${A}${alpha * 1.5})`;
+            ctx.fill();
+            ctx.restore();
+        }
+
+        function drawTriangle(x, y, size, rot, alpha, filled) {
+            ctx.save();
+            ctx.translate(x, y);
+            ctx.rotate(rot);
+            ctx.beginPath();
+            ctx.moveTo(0, -size);
+            ctx.lineTo(size * 0.866, size * 0.5);
+            ctx.lineTo(-size * 0.866, size * 0.5);
+            ctx.closePath();
+            if (filled) {
+                ctx.fillStyle = `${G}${alpha * 0.3})`;
+                ctx.fill();
+            }
+            ctx.strokeStyle = `${G}${alpha})`;
+            ctx.lineWidth = 0.8;
+            ctx.stroke();
+            ctx.restore();
+        }
+
+        function draw() {
+            const cw = W(), ch = H();
+            ctx.clearRect(0, 0, cw, ch);
+
+            /* ── Base: dark gradient with warm tones ── */
+            const bg = ctx.createLinearGradient(0, 0, cw, ch);
+            bg.addColorStop(0,   '#0c0900');
+            bg.addColorStop(0.3, '#0d0d12');
+            bg.addColorStop(0.7, '#100a00');
+            bg.addColorStop(1,   '#0d0d12');
+            ctx.fillStyle = bg;
+            ctx.fillRect(0, 0, cw, ch);
+
+            /* ── Radial spotlight from top-center ── */
+            const spot = ctx.createRadialGradient(cw*0.5, 0, 0, cw*0.5, 0, ch*0.9);
+            spot.addColorStop(0,   'rgba(212,150,40,0.14)');
+            spot.addColorStop(0.5, 'rgba(212,140,30,0.05)');
+            spot.addColorStop(1,   'transparent');
+            ctx.fillStyle = spot;
+            ctx.fillRect(0, 0, cw, ch);
+
+            /* ── Constellation nodes + lines ── */
+            nodes.forEach(n => {
+                n.x = (n.x + n.vx + 1) % 1;
+                n.y = (n.y + n.vy + 1) % 1;
+            });
+            ctx.save();
+            for (let i = 0; i < nodes.length; i++) {
+                for (let j = i + 1; j < nodes.length; j++) {
+                    const dx = (nodes[i].x - nodes[j].x) * cw;
+                    const dy = (nodes[i].y - nodes[j].y) * ch;
+                    const dist = Math.sqrt(dx*dx + dy*dy);
+                    if (dist < cw * 0.35) {
+                        const a = (1 - dist / (cw * 0.35)) * 0.12;
+                        ctx.strokeStyle = `${G}${a})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.beginPath();
+                        ctx.moveTo(nodes[i].x * cw, nodes[i].y * ch);
+                        ctx.lineTo(nodes[j].x * cw, nodes[j].y * ch);
+                        ctx.stroke();
+                    }
+                }
+            }
+            nodes.forEach(n => {
+                ctx.beginPath();
+                ctx.arc(n.x * cw, n.y * ch, 1.5, 0, Math.PI * 2);
+                ctx.fillStyle = `${G}0.3)`;
+                ctx.fill();
+            });
+            ctx.restore();
+
+            /* ── Rotating dashed rings ── */
+            rings.forEach(ring => {
+                ring.angle += ring.speed;
+                ctx.save();
+                ctx.translate(ring.cx * cw, ring.cy * ch);
+                ctx.rotate(ring.angle);
+                ctx.setLineDash(ring.dash);
+                ctx.strokeStyle = `${G}${ring.alpha})`;
+                ctx.lineWidth = ring.width;
+                ctx.beginPath();
+                ctx.arc(0, 0, ring.r * Math.min(cw, ch), 0, Math.PI * 2);
+                ctx.stroke();
+                ctx.restore();
+            });
+
+            /* ── Triangles ── */
+            triangles.forEach(t => {
+                t.rot += t.rotSpeed;
+                t.floatAngle += t.floatSpeed;
+                const fx = t.x + Math.cos(t.floatAngle) * 0.02;
+                const fy = t.y + Math.sin(t.floatAngle * 0.7) * 0.015;
+                drawTriangle(fx * cw, fy * ch, t.size, t.rot, t.alpha, t.filled);
+            });
+
+            /* ── Scan line ── */
+            scanY = (scanY + scanSpeed) % 1;
+            const scanGrad = ctx.createLinearGradient(0, (scanY - 0.04) * ch, 0, (scanY + 0.04) * ch);
+            scanGrad.addColorStop(0,   'transparent');
+            scanGrad.addColorStop(0.5, `${G}0.09)`);
+            scanGrad.addColorStop(1,   'transparent');
+            ctx.fillStyle = scanGrad;
+            ctx.fillRect(0, (scanY - 0.04) * ch, cw, 0.08 * ch);
+
+            /* ── Cross sparks ── */
+            sparks.forEach(s => {
+                s.pulse += s.pulseSpeed;
+                s.rot += s.rotSpeed;
+                const pa = 0.5 + 0.5 * Math.sin(s.pulse);
+                drawStar(s.x * cw, s.y * ch, s.size * pa, s.rot, s.targetAlpha * pa);
+            });
+
+            /* ── Bottom warm glow ── */
+            const bot = ctx.createRadialGradient(cw*0.5, ch*1.05, 0, cw*0.5, ch*1.05, cw*0.65);
+            bot.addColorStop(0, 'rgba(200,130,20,0.2)');
+            bot.addColorStop(1, 'transparent');
+            ctx.fillStyle = bot;
+            ctx.fillRect(0, 0, cw, ch);
+
+            requestAnimationFrame(draw);
+        }
+        requestAnimationFrame(draw);
+    })();
+
+    (function() {
+        const canvas = document.getElementById('photoCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+
+        function resize() {
+            canvas.width  = canvas.offsetWidth;
+            canvas.height = canvas.offsetHeight;
+        }
+        resize();
+        window.addEventListener('resize', resize);
+
+        const GOLD   = [212, 170, 80];
+        const AMBER  = [255, 180, 50];
+        const WHITE  = [255, 240, 200];
+
+        /* Particles */
+        const particles = Array.from({ length: 60 }, () => makeParticle());
+        function makeParticle() {
+            return {
+                x: Math.random(), y: Math.random(),
+                r: 0.5 + Math.random() * 2.5,
+                speed: 0.00015 + Math.random() * 0.0003,
+                angle: Math.random() * Math.PI * 2,
+                spin:  (Math.random() - 0.5) * 0.012,
+                alpha: 0,
+                targetAlpha: 0.3 + Math.random() * 0.6,
+                fadeSpeed: 0.005 + Math.random() * 0.01,
+                color: [GOLD, AMBER, WHITE][Math.floor(Math.random() * 3)],
+                pulse: Math.random() * Math.PI * 2,
+                pulseSpeed: 0.02 + Math.random() * 0.03
+            };
+        }
+
+        /* Light Bursts */
+        const bursts = [];
+        function addBurst() {
+            bursts.push({
+                x: 0.2 + Math.random() * 0.6,
+                y: 0.2 + Math.random() * 0.7,
+                r: 0, maxR: 0.18 + Math.random() * 0.22,
+                alpha: 0.55, growing: true,
+                speed: 0.003 + Math.random() * 0.003
+            });
+        }
+        addBurst();
+        setInterval(addBurst, 2400);
+
+        /* Flowing lines */
+        const lines = Array.from({ length: 5 }, () => ({
+            y: Math.random(), speed: 0.0003 + Math.random() * 0.0005,
+            maxAlpha: 0.12 + Math.random() * 0.15,
+            dir: Math.random() > 0.5 ? 1 : -1, offset: Math.random()
+        }));
+
+        function draw() {
+            const W = canvas.width, H = canvas.height;
+            ctx.clearRect(0, 0, W, H);
+
+            /* Base bg */
+            const bg = ctx.createLinearGradient(0, 0, W * 0.6, H);
+            bg.addColorStop(0,   '#0e0b00');
+            bg.addColorStop(0.4, '#0d0d12');
+            bg.addColorStop(1,   '#110900');
+            ctx.fillStyle = bg;
+            ctx.fillRect(0, 0, W, H);
+
+            /* Grid */
+            ctx.save();
+            ctx.strokeStyle = 'rgba(212,170,80,0.04)';
+            ctx.lineWidth = 1;
+            for (let x = 0; x < W; x += 36) { ctx.beginPath(); ctx.moveTo(x,0); ctx.lineTo(x,H); ctx.stroke(); }
+            for (let y = 0; y < H; y += 36) { ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(W,y); ctx.stroke(); }
+            ctx.restore();
+
+            /* Flowing lines */
+            lines.forEach(ln => {
+                ln.offset = (ln.offset + ln.speed * ln.dir + 1) % 1;
+                const alpha = Math.sin(ln.offset * Math.PI) * ln.maxAlpha;
+                const y = ln.y * H;
+                const grad = ctx.createLinearGradient(0, y, W, y);
+                grad.addColorStop(0,   'transparent');
+                grad.addColorStop(0.3, `rgba(212,170,80,${alpha})`);
+                grad.addColorStop(0.7, `rgba(255,210,100,${alpha * 0.7})`);
+                grad.addColorStop(1,   'transparent');
+                ctx.fillStyle = grad;
+                ctx.fillRect(0, y - 1, W, 2);
+            });
+
+            /* Bursts */
+            for (let i = bursts.length - 1; i >= 0; i--) {
+                const b = bursts[i];
+                if (b.growing) { b.r += b.speed; if (b.r >= b.maxR) b.growing = false; }
+                else { b.alpha -= 0.008; if (b.alpha <= 0) { bursts.splice(i, 1); continue; } }
+                const gx = ctx.createRadialGradient(b.x*W, b.y*H, 0, b.x*W, b.y*H, b.r*Math.min(W,H));
+                gx.addColorStop(0,   `rgba(255,220,120,${b.alpha * 0.9})`);
+                gx.addColorStop(0.3, `rgba(212,170,80,${b.alpha * 0.5})`);
+                gx.addColorStop(1,   'transparent');
+                ctx.fillStyle = gx;
+                ctx.beginPath();
+                ctx.arc(b.x*W, b.y*H, b.r*Math.min(W,H), 0, Math.PI*2);
+                ctx.fill();
+            }
+
+            /* Particles */
+            particles.forEach(p => {
+                p.angle += p.spin;
+                p.x += Math.cos(p.angle) * p.speed;
+                p.y += Math.sin(p.angle) * p.speed * 0.6;
+                if (p.x < -0.05) p.x = 1.05;
+                if (p.x > 1.05)  p.x = -0.05;
+                if (p.y < -0.05) p.y = 1.05;
+                if (p.y > 1.05)  p.y = -0.05;
+                p.pulse += p.pulseSpeed;
+                const pf = 0.7 + 0.3 * Math.sin(p.pulse);
+                p.alpha += (p.targetAlpha - p.alpha) * p.fadeSpeed;
+                const [r,g,b] = p.color;
+                const fa = p.alpha * pf;
+                const glow = ctx.createRadialGradient(p.x*W, p.y*H, 0, p.x*W, p.y*H, p.r*6);
+                glow.addColorStop(0, `rgba(${r},${g},${b},${fa})`);
+                glow.addColorStop(1, 'transparent');
+                ctx.beginPath(); ctx.arc(p.x*W, p.y*H, p.r*6, 0, Math.PI*2);
+                ctx.fillStyle = glow; ctx.fill();
+                ctx.beginPath(); ctx.arc(p.x*W, p.y*H, p.r, 0, Math.PI*2);
+                ctx.fillStyle = `rgba(${r},${g},${b},${Math.min(fa*1.8,1)})`; ctx.fill();
+            });
+
+            /* Bottom warm ambient */
+            const bot = ctx.createRadialGradient(W*0.5, H*1.1, 0, W*0.5, H*1.1, W*0.7);
+            bot.addColorStop(0, 'rgba(212,140,30,0.18)');
+            bot.addColorStop(1, 'transparent');
+            ctx.fillStyle = bot;
+            ctx.fillRect(0, 0, W, H);
+
+            requestAnimationFrame(draw);
+        }
+        requestAnimationFrame(draw);
+    })();
+    </script>
+</body>
+</html>
